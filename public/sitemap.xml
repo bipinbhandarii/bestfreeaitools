@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://bestfreeaitools.online/</loc><priority>1.0</priority></url>
+  <url><loc>https://bestfreeaitools.online/tools</loc><priority>0.9</priority></url>
+  <url><loc>https://bestfreeaitools.online/categories</loc><priority>0.9</priority></url>
+  <url><loc>https://bestfreeaitools.online/blog</loc><priority>0.9</priority></url>
+  <url><loc>https://bestfreeaitools.online/about</loc><priority>0.6</priority></url>
+  <url><loc>https://bestfreeaitools.online/contact</loc><priority>0.6</priority></url>
+  <url><loc>https://bestfreeaitools.online/privacy</loc><priority>0.3</priority></url>
+  <url><loc>https://bestfreeaitools.online/terms</loc><priority>0.3</priority></url>
+
+  <!-- Tools -->
+  <url><loc>https://bestfreeaitools.online/tool/chatgpt</loc><priority>0.8</priority></url>
+  <url><loc>https://bestfreeaitools.online/tool/canva-ai</loc><priority>0.8</priority></url>
+  <url><loc>https://bestfreeaitools.online/tool/runway</loc><priority>0.8</priority></url>
+  <url><loc>https://bestfreeaitools.online/tool/leonardo-ai</loc><priority>0.8</priority></url>
+  <url><loc>https://bestfreeaitools.online/tool/grammarly</loc><priority>0.8</priority></url>
+  <url><loc>https://bestfreeaitools.online/tool/elevenlabs</loc><priority>0.8</priority></url>
+  <url><loc>https://bestfreeaitools.online/tool/notion-ai</loc><priority>0.8</priority></url>
+  <url><loc>https://bestfreeaitools.online/tool/capcut</loc><priority>0.8</priority></url>
+  <url><loc>https://bestfreeaitools.online/tool/pictory</loc><priority>0.8</priority></url>
+  <url><loc>https://bestfreeaitools.online/tool/logoai</loc><priority>0.8</priority></url>
+  <url><loc>https://bestfreeaitools.online/tool/remove-bg</loc><priority>0.8</priority></url>
+  <url><loc>https://bestfreeaitools.online/tool/perplexity</loc><priority>0.8</priority></url>
+
+  <!-- Blog Articles -->
+  <url><loc>https://bestfreeaitools.online/blog/10-best-free-ai-tools-for-students-in-2025</loc><priority>0.7</priority></url>
+  <url><loc>https://bestfreeaitools.online/blog/how-to-create-videos-with-ai-beginners-guide</loc><priority>0.7</priority></url>
+  <url><loc>https://bestfreeaitools.online/blog/free-ai-image-generators-you-should-try-today</loc><priority>0.7</priority></url>
+  <url><loc>https://bestfreeaitools.online/blog/7-free-ai-writing-assistants-to-write-faster</loc><priority>0.7</priority></url>
+  <url><loc>https://bestfreeaitools.online/blog/best-free-ai-voice-generators-for-creators</loc><priority>0.7</priority></url>
+  <url><loc>https://bestfreeaitools.online/blog/how-to-design-a-brand-logo-using-free-ai-tools</loc><priority>0.7</priority></url>
+</urlset>
