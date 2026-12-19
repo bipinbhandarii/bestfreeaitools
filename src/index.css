@@ -1,0 +1,74 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@layer base {
+  html {
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    scroll-behavior: smooth;
+  }
+
+  body {
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    overflow-x: hidden;
+  }
+
+  button,
+  a {
+    cursor: pointer;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+    *,
+    *::before,
+    *::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.01ms !important;
+    }
+  }
+}
+
+.hero-surface {
+  background: radial-gradient(circle at 76% 38%, rgba(191, 219, 254, 0.55) 0%, rgba(239, 246, 255, 0.85) 36%, rgba(248, 250, 255, 0.92) 70%, #ffffff 100%);
+}
+
+.dark .hero-surface {
+  background: radial-gradient(circle at 76% 38%, rgba(37, 99, 235, 0.22) 0%, rgba(15, 23, 42, 0.96) 48%, #020617 100%);
+}
+
+.hero-dots {
+  background-image: radial-gradient(rgba(37, 99, 235, 0.22) 1.5px, transparent 1.5px);
+  background-size: 16px 16px;
+}
+
+.dark .hero-dots {
+  background-image: radial-gradient(rgba(96, 165, 250, 0.22) 1.5px, transparent 1.5px);
+  background-size: 16px 16px;
+}
+
+.card-shadow {
+  box-shadow: 0 2px 12px rgba(15, 23, 42, 0.05), 0 1px 2px rgba(15, 23, 42, 0.03);
+}
+
+.card-shadow:hover {
+  box-shadow: 0 10px 28px rgba(37, 99, 235, 0.1), 0 2px 6px rgba(15, 23, 42, 0.05);
+}
+
+.dark .card-shadow {
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.35);
+}
+
+.dark .card-shadow:hover {
+  box-shadow: 0 10px 28px rgba(37, 99, 235, 0.22);
+}
+
+.search-shadow {
+  box-shadow: 0 10px 30px rgba(37, 99, 235, 0.12), 0 2px 6px rgba(15, 23, 42, 0.04);
+}
+
+.dark .search-shadow {
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.45);
+}
