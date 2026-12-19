@@ -1,9 +1,8 @@
-name: Deploy Vite to GitHub Pages
+name: Deploy to GitHub Pages
 
 on:
   push:
-    branches:
-      - main
+    branches: [main]
   workflow_dispatch:
 
 permissions:
@@ -28,12 +27,15 @@ jobs:
           node-version: 20
 
       - name: Install dependencies
-        run: npm install --no-package-lock
+        run: npm install
 
       - name: Build
         run: npm run build
 
-      - name: Upload Artifacts
+      - name: Setup Pages
+        uses: actions/configure-pages@v4
+
+      - name: Upload artifact
         uses: actions/upload-pages-artifact@v3
         with:
           path: './dist'
