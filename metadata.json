@@ -1,0 +1,6 @@
+{
+  "name": "BestFreeAITools",
+  "description": "Discover 100+ free AI tools for students, creators, and business. Compare ratings, free plan limits, pros, cons, and tutorials updated daily on bestfreeaitools.online.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
